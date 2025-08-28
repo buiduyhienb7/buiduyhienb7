@@ -1,5 +1,7 @@
-## Hi there 👋
-
+## About Me 
+👋 Hi everyone. I'm Hien
+- 🔭 I’m currently working on IT Support role
+- 🌱 I’m currently learning about knowledge of system administration
 <!--
 **buiduyhienb7/buiduyhienb7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
